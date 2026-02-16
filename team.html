@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ta">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, user-scalable=yes" />
+    <title>மேலாண்மைக்குழு – HelpingHeartsTamil</title>
+    <meta name="description"
+        content="Helping Hearts Foundation - Management Team. உதவும் இதயங்கள் நிறுவனத்தின் மேலாண்மைக்குழு." />
+    <meta name="theme-color" content="#2c6f44" id="theme-color" />
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&family=Pacifico&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="include.js" defer></script>
+</head>
+
+<body>
+    <a href="#main-content" class="skip-to-content"
+        style="position:absolute; top:-40px; left:0; background:var(--color-primary); color:white; padding:8px 16px; z-index:9999; transition:top 0.3s; text-decoration:none; font-weight:600;">Skip
+        to main content</a>
+
+    <!-- Floating Background Hearts -->
+    <div class="floating-hearts-container" id="heartsContainer"></div>
+
+    <!-- Top bar -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-left"><span>HelpingHeartsTamil – உதவும் இதயங்கள்</span></div>
+            <div class="top-right" style="display: flex; align-items: center;">
+                <!-- SEARCH BAR -->
+                <div class="search-container">
+                    <input type="text" id="searchInput" class="search-input" placeholder="தேடல்...">
+                    <button class="search-btn" id="searchBtn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <div id="searchResults" class="search-results"></div>
+                </div>
+
+                <!-- THEME TOGGLE -->
+                <div class="theme-toggle">
+                    <button id="themeToggle" class="theme-toggle-btn">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+
+                <a href="#" class="social-link"><i class="fab fa-facebook-f"></i>Facebook</a>
+                <a href="#" class="social-link"><i class="fab fa-youtube"></i>YouTube</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="site-header" id="header"></header>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container hero-inner">
+                <div class="hero-text">
+                    <h1>எமது மேலாண்மைக்குழு</h1>
+                    <p>உதவும் இதயங்கள் நிறுவனத்தின் வளர்ச்சிக்கும் சமூகப் பணிக்கும் தலைமை தாங்கும் எமது அர்ப்பணிப்புள்ள
+                        குழுவினர்.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section class="container" style="margin-bottom: 80px;">
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?q=80&w=300&h=300&auto=format&fit=crop"
+                            alt="குமார் இராசேந்திரம் - Founder & President" class="member-image">
+                        <div class="member-social">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">குமார் இராசேந்திரம்</h3>
+                        <p class="member-role">நிறுவனர் & தலைவர்</p>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=300&h=300&auto=format&fit=crop"
+                            alt="செல்வி தர்சினி - Secretary" class="member-image">
+                        <div class="member-social">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">செல்வி தர்சினி</h3>
+                        <p class="member-role">செயலாளர்</p>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=300&h=300&auto=format&fit=crop"
+                            alt="மதிவதனி சற்குணம் - Treasurer" class="member-image">
+                        <div class="member-social">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">மதிவதனி சற்குணம்</h3>
+                        <p class="member-role">பொருளாளர்</p>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?q=80&w=300&h=300&auto=format&fit=crop"
+                            alt="சுதாகர் ஜெயசிங்கம் - Project Manager" class="member-image">
+                        <div class="member-social">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">சுதாகர் ஜெயசிங்கம்</h3>
+                        <p class="member-role">திட்ட முகாமையாளர்</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer"></footer>
+
+    <script>
+        // ===== THEME TOGGLE (LIGHT/DARK MODE) =====
+        function initThemeToggle() {
+            const themeToggle = document.getElementById('themeToggle');
+            const bodyElement = document.body;
+            const themeColorMeta = document.getElementById('theme-color');
+            const icon = themeToggle.querySelector('i');
+
+            // Check for saved theme preference
+            const savedTheme = localStorage.getItem('theme') || 'light';
+            bodyElement.setAttribute('data-theme', savedTheme);
+
+            // Update icon and meta
+            if (savedTheme === 'dark') {
+                icon.classList.remove('fa-moon');
+                icon.classList.add('fa-sun');
+                if (themeColorMeta) themeColorMeta.setAttribute('content', '#0a0c10');
+            } else {
+                icon.classList.remove('fa-sun');
+                icon.classList.add('fa-moon');
+                if (themeColorMeta) themeColorMeta.setAttribute('content', '#2c6f44');
+            }
+
+            themeToggle.addEventListener('click', () => {
+                const currentTheme = bodyElement.getAttribute('data-theme');
+                const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+
+                bodyElement.setAttribute('data-theme', newTheme);
+                localStorage.setItem('theme', newTheme);
+
+                // Toggle icon
+                if (newTheme === 'dark') {
+                    icon.classList.remove('fa-moon');
+                    icon.classList.add('fa-sun');
+                    if (themeColorMeta) themeColorMeta.setAttribute('content', '#0a0c10');
+                } else {
+                    icon.classList.remove('fa-sun');
+                    icon.classList.add('fa-moon');
+                    if (themeColorMeta) themeColorMeta.setAttribute('content', '#2c6f44');
+                }
+            });
+        }
+
+        // ===== SEARCH FUNCTIONALITY =====
+        function initSearch() {
+            const searchInput = document.getElementById('searchInput');
+            const searchBtn = document.getElementById('searchBtn');
+            const searchResults = document.getElementById('searchResults');
+
+            const searchableItems = [
+                { title: "கல்வி உதவித் திட்டம் 2024", category: "திட்டங்கள்", url: "#", content: "1000+ மாணவர்களுக்கு உதவி" },
+                { title: "மருத்துவ முகாம் வெற்றிகரமாக நடைபெற்றது", category: "நிகழ்வுகள்", url: "#", content: "500+ பயனாளிகள்" },
+                { title: "மகளிர் ஒன்றிய புதிய திட்டங்கள்", category: "மகளிர்", url: "#", content: "தொழில் முயற்சி பயிற்சிகள்" },
+                { title: "எம்மைத் தொடர்புகொள்ள", category: "பக்கங்கள்", url: "contact.html", content: "தொடர்பு படிவம் மற்றும் விவரங்கள்" },
+                { title: "எம்மவர் செய்திகள்", category: "பக்கங்கள்", url: "news.html", content: "சமீபத்திய செய்திகள்" },
+                { title: "முகப்பு", category: "பக்கங்கள்", url: "index.html", content: "உதவும் இதயங்கள் நிறுவனம்" }
+            ];
+
+            function performSearch(query) {
+                if (!query || query.trim().length === 0) {
+                    searchResults.classList.remove('active');
+                    return;
+                }
+
+                const results = searchableItems.filter(item =>
+                    item.title.toLowerCase().includes(query.toLowerCase()) ||
+                    item.content.toLowerCase().includes(query.toLowerCase())
+                );
+
+                searchResults.innerHTML = '';
+                if (results.length === 0) {
+                    searchResults.innerHTML = '<div class="search-result-item">முடிவுகள் எதுவும் இல்லை</div>';
+                } else {
+                    results.forEach(result => {
+                        const div = document.createElement('div');
+                        div.className = 'search-result-item';
+                        div.innerHTML = `
+                            <a href="${result.url}">
+                                <h4>${result.title}</h4>
+                                <p>${result.category} - ${result.content.substring(0, 50)}...</p>
+                            </a>
+                        `;
+                        searchResults.appendChild(div);
+                    });
+                }
+                searchResults.classList.add('active');
+            }
+
+            searchInput.addEventListener('input', (e) => performSearch(e.target.value));
+            document.addEventListener('click', (e) => {
+                if (!searchResults.contains(e.target) && e.target !== searchInput) {
+                    searchResults.classList.remove('active');
+                }
+            });
+        }
+
+        document.addEventListener('DOMContentLoaded', function () {
+            // Non-header initializations
+        });
+
+        document.addEventListener('componentLoaded', function (e) {
+            if (e.detail.selector === '.site-header') {
+                initThemeToggle();
+                initSearch();
+            }
+        });
+    </script>
+</body>
+
+</html>
